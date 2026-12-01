@@ -42,7 +42,8 @@ To create orthographic view of given 3D model
 
 11.Use Inspect → Measure to check the sizes against the drawing.
 12.Right-click the design and choose New Drawing → From Design. 
-<img width="1022" height="646" alt="Screenshot 2026-12-01 211534" src="https://github.com/user-attachments/assets/6bba144b-bcfd-4278-89a5-0b02de070325" />
+
+<img width="1102" height="775" alt="Screenshot 2026-12-01 221835" src="https://github.com/user-attachments/assets/78ecc8cc-5d31-4d65-987d-6e45028d9838" />
 
 
 
